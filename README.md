@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Shantanu Ghumade - security research, AppSec, and AI automation" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Shantanu Ghumade, Security Tech Lead at Deriv" width="100%" />
 </p>
 
 # Shantanu Ghumade
