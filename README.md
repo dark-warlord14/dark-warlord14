@@ -4,7 +4,7 @@
 
 # Shantanu Ghumade
 
-Hi, I'm Shantanu. I am a Security Assurance Tech Lead at [Deriv](https://deriv.com) in Malaysia, and I have been doing pentesting and application security since 2020.
+Hi, I'm Shantanu. I am a Security Tech Lead at [Deriv](https://deriv.com) in Malaysia, and I have been doing pentesting and application security since 2020.
 
 Most of my work is AppSec, code review, cloud hardening and DevSecOps. Lately I have been spending a lot of time on AI agents that take over the repetitive parts of security work.
 
