@@ -6,7 +6,7 @@
 
 Hi, I'm Shantanu. I am a Security Tech Lead at [Deriv](https://deriv.com) in Malaysia, and I have been doing pentesting and application security since 2020.
 
-Most of my work is AppSec, code review, cloud hardening and DevSecOps. Lately I have been spending a lot of time on AI agents that take over the repetitive parts of security work.
+Most of my work is AppSec, code review, cloud hardening and DevSecOps. I also do detection engineering, malware reversing and incident handling. Lately I have been spending a lot of time on AI agents that take over the repetitive parts of security work.
 
 I also do bug bounty, play CTFs with my team at Deriv, and write about the things I break or reverse.
 
@@ -44,6 +44,7 @@ I passed OSWE in January 2026 and shared what I used.
 - All projects: [aivault.securityjunky.com](https://aivault.securityjunky.com/)
 - Blog: [securityjunky.com](https://securityjunky.com/)
 - LinkedIn: [linkedin.com/in/dark-warlord14](https://www.linkedin.com/in/dark-warlord14/)
+- X: [x.com/dark_warlord14](https://x.com/dark_warlord14)
 - HackerOne: [hackerone.com/dark_warlord14](https://hackerone.com/dark_warlord14)
 - Hack The Box: [app.hackthebox.com/users/147927](https://app.hackthebox.com/users/147927)
 - Medium: [medium.com/@dark_warlord14](https://medium.com/@dark_warlord14)
