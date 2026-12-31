@@ -4,47 +4,48 @@
 
 # Shantanu Ghumade
 
-I work in security assurance at [Deriv](https://deriv.com), mostly around AppSec, secure code review, DevSecOps, cloud hardening, and the parts of AI automation that make security work less repetitive.
+Hi, I'm Shantanu. I am a Security Assurance Tech Lead at [Deriv](https://deriv.com) in Malaysia, and I have been doing pentesting and application security since 2020.
 
-I like building practical things: archives, dashboards, recon helpers, CVE monitors, and small bits of automation that help engineers spot problems earlier. I also write about the messier parts of security work, where the useful lessons usually hide.
+Most of my work is AppSec, code review, cloud hardening and DevSecOps. Lately I have been spending a lot of time on AI agents that take over the repetitive parts of security work.
 
-## Current Focus
+I also do bug bounty, play CTFs with my team at Deriv, and write about the things I break or reverse.
 
-- Leading security assurance work across application, API, mobile, cloud, and CI/CD surfaces
-- Using AI to speed up AppSec triage, threat intelligence, secure review, and security workflow automation
-- Building security tools that are boring in the best way: reliable, searchable, and useful under pressure
-- Writing public research, field notes, and learning material for people who like taking systems apart
+## Things I maintain
 
-## Featured Work
+- [Chromium VRP Archive](https://vrp-reports.aivault.securityjunky.com/) - Publicly disclosed Chromium VRP reports with their bounties and PoC files, in one searchable place. It updates every week. ([repo](https://github.com/dark-warlord14/vrp-reports))
+- [ZDI Advisories](https://zdi-dashboard.pages.dev/) - Published and upcoming Zero Day Initiative advisories, searchable by vendor, CVE and CVSS. It updates every day. ([repo](https://github.com/dark-warlord14/zdi-dashboard))
+- [JSScanner](https://github.com/dark-warlord14/JSScanner) - Scans JavaScript files for endpoints and secrets.
+- [ffufplus](https://github.com/dark-warlord14/ffufplus) - A wrapper around ffuf for directory, VHOST and parameter fuzzing.
+- [CVENotifier](https://github.com/dark-warlord14/CVENotifier) - Sends CVE alerts for the products you care about.
 
-- [SecurityJunky](https://securityjunky.com/) - AppSec, DevSecOps, cloud security, AI automation, and vulnerability research notes.
-- [AI Vault](https://aivault.securityjunky.com/) - A home for projects, experiments, research, and shipped security-adjacent work.
-- [Chromium VRP Archive](https://vrp-reports.aivault.securityjunky.com/) - A searchable archive of disclosed Chromium VRP reports and bounty metadata.
-- [QuiloBook Malware Analysis](https://derivai.substack.com/p/supply-chain-attack-via-trusted-vendor-communications) - A Deriv security writeup co-authored with Deriv's Head of Security on a supply-chain attack delivered through trusted vendor communications.
-- [BeaverTail Malware Analysis](https://medium.com/deriv-tech/how-a-fake-ai-recruiter-delivers-five-staged-malware-disguised-as-a-dream-job-64cc68fec263) - A deep dive into a fake recruiter campaign, malicious GitHub repo, and multi-stage payload chain.
-- [OSWE Certification Journey](https://medium.com/@dark_warlord14/my-journey-to-becoming-a-certified-offsec-web-expert-oswe-267d31341fbd) - Notes from preparing for and passing OSWE on the first attempt.
-- [PolyLens](https://polylens.aivault.securityjunky.com/) - A sharper workspace for Polymarket discovery and portfolio context.
+## OSWE material
 
-## Tools and Projects
+I passed OSWE in January 2026 and shared what I used.
 
-- [CVENotifier](https://github.com/dark-warlord14/CVENotifier) - Custom CVE feed notifications for tracked technologies and products.
-- [JSScanner](https://github.com/dark-warlord14/JSScanner) - Bash tooling for JavaScript endpoint and secret discovery during recon.
-- [ffufplus](https://github.com/dark-warlord14/ffufplus) - Automation around ffuf for content discovery workflows.
-- [ZDI Advisories](https://zdi-dashboard.pages.dev/) - Searchable Zero Day Initiative advisory dashboard.
-- [Unofficial OSWE Exam Notes](https://github.com/dark-warlord14/Unofficial-OSWE-Exam-Notes) - Notes and observations from OSWE preparation.
+- [oswe-exploit-kit](https://github.com/dark-warlord14/oswe-exploit-kit) - Python templates I wrote while solving the labs, so I did not have to start every exploit from scratch.
+- [Unofficial OSWE Exam Notes](https://github.com/dark-warlord14/Unofficial-OSWE-Exam-Notes) - What I could find about the exam format before taking it.
+- [OSWE-AI-Shield](https://github.com/dark-warlord14/OSWE-AI-Shield) - A Chrome extension that blocks AI sites, so I would not open one out of habit during the exam.
 
-## Credentials
+## Writing
 
-- OSWE, OffSec Web Expert
-- OSCP, OffSec Certified Professional
+- [My Journey to becoming a certified OffSec Web Expert (OSWE)](https://medium.com/@dark_warlord14/my-journey-to-becoming-a-certified-offsec-web-expert-oswe-267d31341fbd) - How I prepared, where I got lazy, and the two times I panicked during the exam.
+- [How a Fake AI Recruiter Delivers Five-Staged Malware Disguised as a Dream Job](https://medium.com/deriv-tech/how-a-fake-ai-recruiter-delivers-five-staged-malware-disguised-as-a-dream-job-64cc68fec263) - We reversed a malware campaign that reached developers through fake recruiters on LinkedIn.
+- [Supply Chain Attack via Trusted Vendor Communications](https://derivai.substack.com/p/supply-chain-attack-via-trusted-vendor-communications) - A Deriv write-up I co-authored on malware delivered by a vendor contact people already trusted.
+- Older posts are on [securityjunky.com](https://securityjunky.com/).
 
-## Elsewhere
+## Certifications
+
+- [OSWE](https://credentials.offsec.com/51b2a38b-8b59-4c6f-a284-27ff3826e5e6), OffSec Web Expert (Jan 2026)
+- [OSCP](https://credentials.offsec.com/cde92413-1dfd-4ef1-8439-983d1baceeab), OffSec Certified Professional (Jul 2021)
+
+## Find me
 
 - Resume: [resume.aivault.securityjunky.com](https://resume.aivault.securityjunky.com/)
-- LinkedIn: [linkedin.com/in/dark-warlord14](https://www.linkedin.com/in/dark-warlord14/)
+- All projects: [aivault.securityjunky.com](https://aivault.securityjunky.com/)
 - Blog: [securityjunky.com](https://securityjunky.com/)
+- LinkedIn: [linkedin.com/in/dark-warlord14](https://www.linkedin.com/in/dark-warlord14/)
+- HackerOne: [hackerone.com/dark_warlord14](https://hackerone.com/dark_warlord14)
+- Hack The Box: [app.hackthebox.com/users/147927](https://app.hackthebox.com/users/147927)
 - Medium: [medium.com/@dark_warlord14](https://medium.com/@dark_warlord14)
 
-[![GitHub followers](https://img.shields.io/github/followers/dark-warlord14?label=GitHub&style=flat-square)](https://github.com/dark-warlord14)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square)](https://www.linkedin.com/in/dark-warlord14/)
-[![Blog](https://img.shields.io/badge/Blog-SecurityJunky-black?style=flat-square)](https://securityjunky.com/)
+I also built [PolyLens](https://polylens.aivault.securityjunky.com/), a dashboard for finding Polymarket markets. It has nothing to do with security.
