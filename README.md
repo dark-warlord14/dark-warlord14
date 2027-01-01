@@ -13,7 +13,7 @@ I also do bug bounty, play CTFs with my team at Deriv, and write about the thing
 ## Things I maintain
 
 - [Chromium VRP Archive](https://vrp-reports.aivault.securityjunky.com/) - Publicly disclosed Chromium VRP reports with their bounties and PoC files, in one searchable place. It updates every week. ([repo](https://github.com/dark-warlord14/vrp-reports))
-- [ZDI Advisories](https://zdi-dashboard.pages.dev/) - Published and upcoming Zero Day Initiative advisories, searchable by vendor, CVE and CVSS. It updates every day. ([repo](https://github.com/dark-warlord14/zdi-dashboard))
+- [ZDI Advisories](https://zdi.aivault.securityjunky.com/) - Published and upcoming Zero Day Initiative advisories, searchable by vendor, CVE and CVSS. It updates every day. ([repo](https://github.com/dark-warlord14/zdi-dashboard))
 - [JSScanner](https://github.com/dark-warlord14/JSScanner) - Scans JavaScript files for endpoints and secrets.
 - [ffufplus](https://github.com/dark-warlord14/ffufplus) - A wrapper around ffuf for directory, VHOST and parameter fuzzing.
 - [CVENotifier](https://github.com/dark-warlord14/CVENotifier) - Sends CVE alerts for the products you care about.
